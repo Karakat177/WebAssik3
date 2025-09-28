@@ -1,0 +1,72 @@
+.portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  color: white;
+  padding: 15px;
+}
+
+.portfolio-header .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.portfolio-header .nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.portfolio-header .nav-links a:hover {
+  text-decoration: underline;
+}
+
+.portfolio-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.project-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Added image width and height */
+.project-card img {
+  width: 100%;      /* makes image full width of card */
+  height: 200px;    /* fixed height for all project images */
+  object-fit: cover; /* crop and scale without distortion */
+  border-radius: 10px;
+}
+
+.info {
+  background: #ddd;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.portfolio-footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
